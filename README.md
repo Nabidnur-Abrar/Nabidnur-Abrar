@@ -27,6 +27,15 @@ Both repositories include the code, tests, raw results, notebooks and a technica
 | ARC Prize 2026, ARC-AGI-3 (team leader) | Bronze medal, 355th of 4,923 |
 | BirdCLEF+ 2026 | Bronze medal, 371st of 4,091 |
 
+## Gallery
+
+| Letter of recommendation | First Prize, TEHI 2026 | Outstanding Award, CUHK-X 2026 |
+| --- | --- | --- |
+| <a href="gallery/README.md"><img src="gallery/letter-of-recommendation-galway.png" width="240" alt="Letter of recommendation, University of Galway"></a> | <a href="gallery/README.md"><img src="gallery/tehi-2026-first-prize-best-project.jpg" width="280" alt="TEHI 2026 First Prize, Best Project Award"></a> | <a href="gallery/README.md"><img src="gallery/cuhk-x-2026-outstanding-award.png" width="280" alt="CUHK-X 2026 Outstanding Award"></a> |
+| Saeed Alsamhi, Insight Centre, University of Galway | Prahari, with Shovon Das | Large Model Track, with Koushik Rudra |
+
+[**See all certificates**](gallery/README.md), including my iCONEECT 2026 paper on generating Bangla news headlines.
+
 ## Tools
 
 Python, C, C++, SQL · PyTorch, Hugging Face Transformers, scikit-learn, NumPy, Numba, faiss, ONNX Runtime · Linux, Git, LaTeX
